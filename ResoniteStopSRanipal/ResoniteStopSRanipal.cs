@@ -36,7 +36,7 @@ namespace ResoniteStopSRanipal
 
                 codeInstructions.InsertRange(0, [
                     new CodeInstruction(OpCodes.Ldc_I4_0), // Load false onto the stack
-                    new CodeInstruction(OpCodes.Ret), // Stop loading this shit.
+                    new CodeInstruction(OpCodes.Ret), // Stop loading this.
                     ]);
                 Msg("Stop SRanipal is loaded. It will prevent the ViveProEyeTrackingDriver from registering now!");
                 return codeInstructions;
